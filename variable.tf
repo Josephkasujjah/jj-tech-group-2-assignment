@@ -10,3 +10,4 @@ variable "aws_buckt2" {
     default = "my-tf-test-bucket-1142"
   
 }
+## this is the end of my configration file
